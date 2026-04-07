@@ -1,0 +1,13 @@
+Source: mypackage
+Section: utils
+Priority: optional
+Maintainer: Leonid <leonid005xc@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.0
+Rules-Requires-Root: no
+
+Package: mypackage
+Architecture: all
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: My first Debian package
+ A simple hello world program created as a learning exercise.

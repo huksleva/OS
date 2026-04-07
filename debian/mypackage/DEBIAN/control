@@ -1,0 +1,9 @@
+Package: mypackage
+Version: 1.0
+Architecture: all
+Maintainer: Leonid <leonid005xc@gmail.com>
+Installed-Size: 10
+Section: utils
+Priority: optional
+Description: My first Debian package
+ A simple hello world program created as a learning exercise.
